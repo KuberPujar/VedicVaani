@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-natural-bg: #FDFBF7;
+  --color-natural-text: #3D405B;
+  --color-natural-terra: #E07A5F;
+  --color-natural-sage: #81B29A;
+  --color-natural-tan: #D4A373;
+  --color-natural-border: #E9E1D4;
+  --color-natural-muted: #F2EDE4;
+  
+  --font-serif: "Georgia", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+  body {
+    @apply font-serif bg-natural-bg text-natural-text;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .ios-transition {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  
+  .card-natural {
+    @apply bg-white rounded-[32px] border border-natural-border p-6 shadow-sm;
+  }
+}
